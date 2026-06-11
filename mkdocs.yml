@@ -1,0 +1,53 @@
+site_name: Guia de Frameworks, Arquiteturas e Pipelines de Dados
+site_description: Guia técnico-metodológico para especificação, implementação e avaliação científica de frameworks.
+site_author: Ronaldo Correia
+repo_name: guia-frameworks-pipelines-dados
+repo_url: https://github.com/seu-usuario/guia-frameworks-pipelines-dados
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.highlight
+nav:
+  - Início: index.md
+  - 01. Finalidade e escopo: 01-finalidade-escopo.md
+  - 02. Conceitos fundamentais: 02-conceitos-fundamentais.md
+  - 03. Fundamentação teórica e metodológica: 03-fundamentacao-teorica-metodologica.md
+  - 04. Da lacuna ao artefato: 04-da-lacuna-ao-artefato.md
+  - 05. Visões arquiteturais: 05-visoes-arquiteturais.md
+  - 06. Especificação formal de módulos: 06-especificacao-modulos.md
+  - 07. Contratos entre módulos: 07-contratos-modulos.md
+  - 08. Metadados: 08-metadados.md
+  - 09. Rastreabilidade e proveniência: 09-rastreabilidade-proveniencia.md
+  - 10. Governança, qualidade, ética e segurança: 10-governanca-qualidade-etica.md
+  - 11. Reprodutibilidade: 11-reprodutibilidade.md
+  - 12. Agentes inteligentes: 12-agentes-inteligentes.md
+  - 13. Implementação de referência: 13-implementacao-referencia.md
+  - 14. Testes: 14-testes.md
+  - 15. Avaliação científica: 15-avaliacao-cientifica.md
+  - 16. Ameaças à validade: 16-ameacas-validade.md
+  - 17. Contribuição científica: 17-contribuicao-cientifica.md
+  - 18. Templates preenchíveis: 18-templates-preenchiveis.md
+  - 19. Estrutura para dissertação/tese/projeto: 19-estrutura-trabalho-academico.md
+  - 20. GitHub Pages e organização do guia: 20-github-pages.md
+  - 21. Referências-base: 21-referencias.md
+  - Exemplos:
+      - EdmLens-T: exemplos-edmlens-t.md
+      - SemED-LLM: exemplos-semed-llm.md
+      - GeoReXAI: exemplos-georexai.md
+      - Framework de Fairness: exemplos-fairness.md
+  - Implementação:
+      - Esqueleto de código: implementacao-esqueleto.md

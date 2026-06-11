@@ -1,0 +1,11 @@
+framework:
+  nome: Framework Fairness
+  versao: 1.0
+  tipo: framework
+rastreabilidade:
+  registrar_dados: true
+  registrar_processos: true
+  registrar_agentes: true
+governanca:
+  exigir_validacao_humana: true
+  anonimizar_dados: true

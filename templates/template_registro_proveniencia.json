@@ -1,0 +1,13 @@
+{
+  "id_proveniencia": "prov_001",
+  "entidade_gerada": "artefato_saida_v1",
+  "tipo_entidade": "dataset/modelo/relatorio/explicacao",
+  "foi_derivada_de": ["artefato_entrada_v1"],
+  "atividade": "nome_da_atividade",
+  "agente": "script_ou_agente",
+  "modulo": "M0_Nome",
+  "parametros": {},
+  "versao_codigo": "commit_hash",
+  "timestamp": "YYYY-MM-DDTHH:MM:SS",
+  "status": "concluido"
+}

@@ -1,0 +1,6 @@
+{
+  "entidade_gerada": "artefato_saida_v1",
+  "foi_derivada_de": ["artefato_entrada_v1"],
+  "atividade": "processamento_exemplo",
+  "agente": "script_exemplo.py"
+}

@@ -1,0 +1,23 @@
+{
+  "modulo": "M0_Nome",
+  "versao": "1.0",
+  "entrada": {
+    "artefato_entrada": {
+      "tipo": "arquivo/tabela/api",
+      "formatos": ["csv", "parquet", "json"],
+      "obrigatorio": true
+    }
+  },
+  "saida": {
+    "artefato_saida": "formato",
+    "log_execucao": "json",
+    "metadados": "json",
+    "linhagem": "json"
+  },
+  "qualidade_minima": {
+    "completude": 0.95,
+    "rastreabilidade": 1.0
+  },
+  "erros_previstos": [],
+  "restricoes_governanca": []
+}

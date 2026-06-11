@@ -1,0 +1,18 @@
+pipeline:
+  nome: framework_exemplo
+  versao: 1.0
+  seed: 42
+modulos:
+  - ingestao
+  - transformacao
+  - modelagem
+  - explicabilidade
+  - relatorio
+rastreabilidade:
+  salvar_logs: true
+  salvar_linhagem: true
+  salvar_parametros: true
+  salvar_agentes: true
+governanca:
+  anonimizar_dados: true
+  exigir_validacao_humana: true

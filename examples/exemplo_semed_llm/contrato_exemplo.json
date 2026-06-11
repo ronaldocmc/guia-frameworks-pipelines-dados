@@ -1,0 +1,6 @@
+{
+  "modulo": "M1_Exemplo",
+  "entrada": {"dataset": "parquet", "schema": "json"},
+  "saida": {"artefato": "json", "log": "json", "linhagem": "json"},
+  "qualidade_minima": {"rastreabilidade": 1.0}
+}

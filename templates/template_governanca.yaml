@@ -1,0 +1,19 @@
+governanca:
+  papeis:
+    pesquisador_responsavel: "Nome"
+    engenheiro_dados: "Nome"
+    especialista_dominio: "Nome"
+  acesso:
+    dados_identificados: "restrito"
+    dados_anonimizados: "pesquisadores_autorizados"
+    resultados_agregados: "publicacao_controlada"
+  privacidade:
+    anonimizar: true
+    minimizar_dados: true
+  agentes:
+    exigir_logs: true
+    bloquear_acoes_alto_impacto_sem_validacao: true
+  auditoria:
+    manter_logs: true
+    manter_linhagem: true
+    manter_versoes: true
